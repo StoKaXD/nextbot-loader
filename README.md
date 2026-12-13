@@ -2,7 +2,7 @@
 
 A **Source / Garry's Mod-style Nextbot** mod for **Minecraft (Fabric)** with custom sprite & audio loading, Garry's Mod Workshop `.gma`/`.vtf` importing, shortest-path chasing, 3D player ragdolls, and Half-Life 2 flatline death effects.
 
-<!-- Drag & drop your demo .mp4 directly into the GitHub README editor to embed the video player here! -->
+https://github.com/user-attachments/assets/10077670-309a-48bf-801f-ef7f3fbb2960<!-- Drag & drop your demo .mp4 directly into the GitHub README editor to embed the video player here! -->
 
 ## Features
 
