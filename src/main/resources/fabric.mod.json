@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "nextbot_loader",
+  "version": "${version}",
+  "name": "Nextbot Loader",
+  "description": "Source/GMod-style Nextbot Loader (Obunga, Garry's Mod Workshop .gma/.vtf importer, and custom PNG/JPG/GIF/MP4 + MP3/OGG/WAV nextbots) with smart shortest-path navigation, ragdoll physics, and HL2 flatline death sound.",
+  "authors": [
+    "StoKaXD"
+  ],
+  "contributors": [
+    "Gemini"
+  ],
+  "license": "MIT",
+  "icon": "assets/nextbot_loader/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.nextbotloader.NextbotLoaderMod"
+    ],
+    "client": [
+      "com.nextbotloader.client.NextbotLoaderClient"
+    ]
+  },
+  "mixins": [
+    "nextbot_loader.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
